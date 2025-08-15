@@ -1,0 +1,11 @@
+# Core dependencies for Edge Case Image Processor
+Pillow>=9.0.0
+pillow-heif>=0.10.0
+pillow-avif-plugin>=1.3.0
+
+# AI Enhancement Dependencies
+# Note: torch is installed manually in the setup process to select CPU-only version
+# to save space. See documentation.
+# For running the Real-ESRGAN model
+realesrgan>=0.3.0
+opencv-python-headless>=4.5.0
